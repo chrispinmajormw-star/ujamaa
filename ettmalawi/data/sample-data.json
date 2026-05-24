@@ -1,0 +1,68 @@
+{
+  "users": [
+    { "id": "1", "email": "admin@ujamaa.mw", "password": "admin123", "role": "admin", "name": "Grace Kamwendo", "district": null, "avatar": "GK", "status": "active" },
+    { "id": "2", "email": "tot@ujamaa.mw", "password": "tot123", "role": "tot", "name": "TOT", "district": "Lilongwe", "avatar": "TD", "status": "active", "clusterId": 0 },
+    { "id": "3", "email": "entry@ujamaa.mw", "password": "entry123", "role": "data_entry", "name": "John Banda", "district": "Lilongwe", "avatar": "JB", "status": "active" },
+    { "id": "4", "email": "coord@ujamaa.mw", "password": "coord123", "role": "district_coordinator", "name": "Mary Chirwa", "district": "Blantyre", "avatar": "MC", "status": "active" },
+    { "id": "5", "email": "viewer@ujamaa.mw", "password": "view123", "role": "viewer", "name": "Tawina Nyirenda", "district": null, "avatar": "TN", "status": "active" }
+  ],
+  "reports": [
+    { "id": 1, "school": "Kawale Primary", "district": "Lilongwe", "zone": "Kawale Zone", "boys": 34, "girls": 38, "curriculum": "HIM", "session": "Topic 1: Getting to Know You", "status": "approved", "submitted_by": "John Banda", "submitted_at": "2026-05-01", "challenges": "Low attendance on day 1", "success": "Boys loved the Adjective Game" },
+    { "id": 2, "school": "Mbayani Primary", "district": "Blantyre", "zone": "Mbayani Zone", "boys": 28, "girls": 32, "curriculum": "GESD", "session": "Session 2: Intro to GESD", "status": "pending", "submitted_by": "Mary Chirwa", "submitted_at": "2026-05-03", "challenges": "None", "success": "Girls loved the Private Parts song" },
+    { "id": 3, "school": "Zomba LEA School", "district": "Zomba", "zone": "Zomba Zone", "boys": 0, "girls": 41, "curriculum": "GESD", "session": "Session 3: Awareness", "status": "approved", "submitted_by": "John Banda", "submitted_at": "2026-05-04", "challenges": "Venue too small", "success": "Great Gazelle Story participation" },
+    { "id": 4, "school": "Mzimba Primary", "district": "Mzimba", "zone": "Mzimba Zone", "boys": 45, "girls": 0, "curriculum": "HIM", "session": "Topic 2: My Value System", "status": "rejected", "submitted_by": "Mary Chirwa", "submitted_at": "2026-05-05", "challenges": "Some boys absent", "success": "Values discussion very lively" },
+    { "id": 5, "school": "Karonga Primary", "district": "Karonga", "zone": "Karonga Zone", "boys": 29, "girls": 31, "curriculum": "Combined", "session": "Topic 6 / Session 6 Combined", "status": "pending", "submitted_by": "John Banda", "submitted_at": "2026-05-06", "challenges": "Rain disrupted session", "success": "Boys and girls worked well together" },
+    { "id": 6, "school": "Dedza Primary", "district": "Dedza", "zone": "Dedza Zone", "boys": 38, "girls": 35, "curriculum": "HIM", "session": "Topic 3: Intro to H.I.M", "status": "approved", "submitted_by": "John Banda", "submitted_at": "2026-05-07", "challenges": "None", "success": "Strong verbal techniques uptake" },
+    { "id": 7, "school": "Dowa LEA School", "district": "Dowa", "zone": "Dowa Zone", "boys": 0, "girls": 44, "curriculum": "GESD", "session": "Session 4: Verbal Techniques", "status": "pending", "submitted_by": "Mary Chirwa", "submitted_at": "2026-05-08", "challenges": "Short on time", "success": "Girls very confident saying NO!" }
+  ],
+  "clusters": [
+    { "id": 0, "name": "Lilongwe Central Cluster", "district": "Lilongwe", "lead": "TOT Demo", "schools": 4, "students": 1240, "progress": 78, "trained": 3 },
+    { "id": 1, "name": "Lilongwe North Cluster", "district": "Lilongwe", "lead": "Agnes Phiri", "schools": 3, "students": 980, "progress": 65, "trained": 2 },
+    { "id": 2, "name": "Blantyre South Cluster", "district": "Blantyre", "lead": "John Mwale", "schools": 3, "students": 890, "progress": 85, "trained": 3 },
+    { "id": 3, "name": "Blantyre Girls Cluster", "district": "Blantyre", "lead": "Mary Chirwa", "schools": 3, "students": 760, "progress": 72, "trained": 2 },
+    { "id": 4, "name": "Zomba Urban Cluster", "district": "Zomba", "lead": "Alinafe Banda", "schools": 4, "students": 1380, "progress": 72, "trained": 3 },
+    { "id": 5, "name": "Mzimba Heritage Cluster", "district": "Mzimba", "lead": "Tawina Nyirenda", "schools": 4, "students": 1050, "progress": 62, "trained": 3 },
+    { "id": 6, "name": "Karonga Lakeshore Cluster", "district": "Karonga", "lead": "Chisomo Phiri", "schools": 3, "students": 720, "progress": 90, "trained": 2 },
+    { "id": 7, "name": "Dedza Highland Cluster", "district": "Dedza", "lead": "Patrick Kachingwe", "schools": 3, "students": 560, "progress": 45, "trained": 2 },
+    { "id": 8, "name": "Dowa Central Cluster", "district": "Dowa", "lead": "Loveness Chirambo", "schools": 4, "students": 1100, "progress": 68, "trained": 3 },
+    { "id": 9, "name": "Mangochi Stars Cluster", "district": "Mangochi", "lead": "Fatima Yusuf", "schools": 3, "students": 680, "progress": 55, "trained": 2 }
+  ],
+  "districts": [
+    { "name": "Lilongwe", "r": "Central", "s": "Active", "tots": 105, "schools": 120, "cov": 35 },
+    { "name": "Blantyre", "r": "Southern", "s": "Active", "tots": 84, "schools": 105, "cov": 28 },
+    { "name": "Zomba", "r": "Southern", "s": "Active", "tots": 54, "schools": 72, "cov": 18 },
+    { "name": "Mzimba", "r": "Northern", "s": "Active", "tots": 72, "schools": 95, "cov": 24 },
+    { "name": "Karonga", "r": "Northern", "s": "Active", "tots": 54, "schools": 62, "cov": 18 },
+    { "name": "Mangochi", "r": "Southern", "s": "Active", "tots": 66, "schools": 90, "cov": 22 },
+    { "name": "Kasungu", "r": "Central", "s": "Active", "tots": 60, "schools": 85, "cov": 20 },
+    { "name": "Dedza", "r": "Central", "s": "Active", "tots": 42, "schools": 68, "cov": 14 },
+    { "name": "Dowa", "r": "Central", "s": "Active", "tots": 45, "schools": 72, "cov": 15 },
+    { "name": "Thyolo", "r": "Southern", "s": "Active", "tots": 48, "schools": 68, "cov": 16 },
+    { "name": "Mulanje", "r": "Southern", "s": "Active", "tots": 42, "schools": 65, "cov": 14 },
+    { "name": "Rumphi", "r": "Northern", "s": "Active", "tots": 45, "schools": 48, "cov": 15 },
+    { "name": "Chitipa", "r": "Northern", "s": "Active", "tots": 36, "schools": 45, "cov": 12 },
+    { "name": "Ntcheu", "r": "Central", "s": "Active", "tots": 36, "schools": 56, "cov": 12 },
+    { "name": "Machinga", "r": "Southern", "s": "Active", "tots": 36, "schools": 65, "cov": 12 },
+    { "name": "Nkhotakota", "r": "Central", "s": "Active", "tots": 24, "schools": 58, "cov": 8 },
+    { "name": "Nkhata Bay", "r": "Northern", "s": "Active", "tots": 30, "schools": 52, "cov": 10 },
+    { "name": "Balaka", "r": "Southern", "s": "Active", "tots": 36, "schools": 48, "cov": 12 },
+    { "name": "Chiradzulu", "r": "Southern", "s": "Completed", "tots": 30, "schools": 38, "cov": 10 },
+    { "name": "Mwanza", "r": "Southern", "s": "Completed", "tots": 18, "schools": 22, "cov": 6 },
+    { "name": "Likoma", "r": "Northern", "s": "Completed", "tots": 12, "schools": 8, "cov": 4 },
+    { "name": "Mchinji", "r": "Central", "s": "Planned", "tots": 0, "schools": 55, "cov": 0 },
+    { "name": "Salima", "r": "Central", "s": "Planned", "tots": 0, "schools": 50, "cov": 0 },
+    { "name": "Ntchisi", "r": "Central", "s": "Planned", "tots": 0, "schools": 42, "cov": 0 },
+    { "name": "Phalombe", "r": "Southern", "s": "Planned", "tots": 0, "schools": 40, "cov": 0 },
+    { "name": "Chikwawa", "r": "Southern", "s": "Active", "tots": 30, "schools": 55, "cov": 10 },
+    { "name": "Nsanje", "r": "Southern", "s": "Planned", "tots": 0, "schools": 35, "cov": 0 },
+    { "name": "Neno", "r": "Southern", "s": "Planned", "tots": 0, "schools": 25, "cov": 0 }
+  ],
+  "trainings": [
+    { "name": "ETT Cohort 12 — Lilongwe Urban", "loc": "Lilongwe", "venue": "Lilongwe Teachers College", "trainers": "Grace Kamwendo, Peter Banda", "dates": "28 Apr — 3 May 2026", "pax": 32, "day": 4, "s": "active" },
+    { "name": "ETT Cohort 13 — Blantyre South", "loc": "Blantyre", "venue": "Soche Community Centre", "trainers": "Mary Chirwa, James Phiri", "dates": "29 Apr — 4 May 2026", "pax": 28, "day": 3, "s": "active" },
+    { "name": "ETT Cohort 14 — Mzimba North", "loc": "Mzimba", "venue": "Mzimba District Education Office", "trainers": "Agnes Nyirenda, Joseph Mhango", "dates": "5 May — 10 May 2026", "pax": 25, "day": null, "s": "upcoming" },
+    { "name": "ETT Cohort 15 — Zomba Rural", "loc": "Zomba", "venue": "Zomba Rural District Hall", "trainers": "Esther Mzumara, David Mkandawire", "dates": "12 May — 17 May 2026", "pax": 30, "day": null, "s": "upcoming" },
+    { "name": "ETT Cohort 11 — Karonga", "loc": "Karonga", "venue": "Karonga CDSS", "trainers": "Grace Kamwendo, Fatsani Ngoma", "dates": "14 Apr — 19 Apr 2026", "pax": 26, "day": 6, "s": "completed" },
+    { "name": "ETT Cohort 10 — Mangochi", "loc": "Mangochi", "venue": "Mangochi Teachers Centre", "trainers": "Mary Chirwa, Peter Banda", "dates": "7 Apr — 12 Apr 2026", "pax": 34, "day": 6, "s": "completed" }
+  ]
+}
